@@ -2,16 +2,16 @@ export const site = {
   name: 'Rodrigo Flores Bertolotti',
   title: 'Rodrigo Flores Bertolotti — AI Systems',
   description:
-    'CS undergraduate at Oregon State University building AI systems: a speech-to-text pipeline at Mibanco (Credicorp), LLM-reliability research at the TRUE AI Lab, and tools of my own.',
+    'CS undergraduate at Oregon State University. I built a speech-to-text pipeline at Mibanco (Credicorp), do LLM-reliability research at the TRUE AI Lab, and build tools of my own.',
   // Recruiter-first lead: the positioning line the 30-second scan lands on
   // before any coursework metadata. Kept defensible verbatim.
   positioning: 'AI systems builder — data pipelines and LLM reliability.',
   focus:
-    "CS undergraduate building AI systems: a speech-to-text pipeline at Mibanco (Credicorp), LLM-reliability research at OSU’s TRUE AI Lab, and tools of my own.",
+    "CS undergraduate. I built a speech-to-text pipeline at Mibanco (Credicorp), do LLM-reliability research at OSU’s TRUE AI Lab, and build tools of my own.",
   education: {
-    line: 'B.S. Computer Science, Oregon State University — completes June 2028. GPA 4.0, Honors Scholar Track B. Area of Specialization: Artificial Intelligence and Scalable Computing, an approved 34-credit custom area taken through OSU’s Accelerated Master’s Program.',
+    line: 'B.S. Computer Science, Oregon State University — completes June 2028. GPA 4.0, Honors Scholar Track B. Area of Specialization: Artificial Intelligence and Scalable Computing, an approved 34-credit custom area; its graduate-level courses are scheduled for 2027–28 through OSU’s Accelerated Master’s Program.',
     coursework:
-      'Specialization — Artificial Intelligence and Scalable Computing: Machine Learning, Deep Learning, Computer Vision I, Big Ideas in AI, Algorithms (Design, Analysis and Implementation), Parallel Programming, Cloud Application Development, Intro to Artificial Intelligence · Also: Computer Architecture & Assembly Language, Data Structures, Algorithms, Calculus I–III, Linear Algebra, Discrete Mathematics, Statistics · Fall 2026: Intro to AI, Intro to Databases, Software Engineering I, Web Development.',
+      'Specialization — Artificial Intelligence and Scalable Computing: Vector Calculus I (completed 2025); courses scheduled 2026–28: Machine Learning, Deep Learning, Computer Vision I, Big Ideas in AI, Algorithms (Design, Analysis and Implementation), Parallel Programming, Cloud Application Development, Intro to Artificial Intelligence · Also: Computer Architecture & Assembly Language, Data Structures, Algorithms, Calculus I–III, Linear Algebra, Discrete Mathematics, Statistics · Fall 2026: Intro to AI, Intro to Databases, Software Engineering I, Web Development.',
   },
   contacts: [
     { label: 'Email', value: 'rf.bertolotti@gmail.com', href: 'mailto:rf.bertolotti@gmail.com' },

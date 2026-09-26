@@ -39,9 +39,7 @@ Site: https://rfbert.me
 
 - New project/research/experience → add a `.md` under `src/content/…` (schema-typed).
 - Updated resume → `cp ~/Documents/Applications-Summer2027/_MASTER/resume-master-general.pdf public/resume.pdf`.
-- **TODO after Summer 2026** — add one quantified-results bullet to
-  `src/content/experience/mibanco.md` (audio volume processed, runtime before→after
-  parallelization, the shipped use case) and fold the figure into its `summary.result`.
-  Keep verbs matched to personal contribution. (Kept here, not as an HTML comment in the
-  content body: markdown passes those straight through to the shipped page.)
+- **2026-09-26** — internship ended 2026-09-15; the closing-deliverable bullet is in
+  `src/content/experience/mibanco.md`; no further Mibanco metrics will exist (never invent one).
+  (Supersedes the earlier "TODO after Summer 2026" item asking for a quantified-results bullet.)
 - Blog later: add a `posts` collection + nav item (nav is data-driven in `site.ts`).

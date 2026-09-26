@@ -8,7 +8,7 @@ stack: [PyTorch, Hugging Face, Slurm]
 summary:
   problem: "Hardware bit-flips can silently corrupt LLM inference — how robust are models, and what defends them?"
   built: "Robustness evaluations on the lab’s fault-injection harness, run at scale on an A40 Slurm cluster."
-  result: "Benchmarked 7 defenses against 2 attack classes across GSM8K, DROP and TriviaQA; co-authored a cross-scale resilience manuscript, now under review."
+  result: "Benchmarked 7 defense configurations against 2 attack classes across GSM8K, DROP and TriviaQA; co-authored a cross-scale resilience manuscript, now under review."
 order: 2
 ---
 

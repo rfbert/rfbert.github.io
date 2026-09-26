@@ -150,8 +150,10 @@ export async function renderOg(label: string): Promise<Buffer> {
           lineHeight: 1.15,
         }),
         text(
-          'Building AI systems — speech-to-text at Mibanco (Credicorp) · LLM-reliability research at OSU',
-          { fontFamily: 'IBM Plex Sans', fontSize: 26, color: C.muted, lineHeight: 1.4 }
+          // Explicit break: without the old "Building" lead the wrap point would
+          // fall inside "LLM-reliability" (the fonts carry no non-breaking hyphen).
+          'AI systems — speech-to-text at Mibanco (Credicorp) ·\nLLM-reliability research at OSU',
+          { fontFamily: 'IBM Plex Sans', fontSize: 26, color: C.muted, lineHeight: 1.4, whiteSpace: 'pre-wrap' }
         ),
       ],
     },
@@ -193,7 +195,7 @@ export async function renderOg(label: string): Promise<Buffer> {
         header,
         band,
         text(
-          'B.S. Computer Science, Oregon State University — expected June 2028 · GPA 4.0, Honors College',
+          'B.S. Computer Science, Oregon State University — completes June 2028 · GPA 4.0 · Honors Scholar Track B · AI & Scalable Computing specialization',
           { fontFamily: 'IBM Plex Mono', fontSize: 22, color: C.muted }
         ),
       ],

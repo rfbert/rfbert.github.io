@@ -1,6 +1,6 @@
 ---
 organization: Universidad de San Martín de Porres
-role: Python Course Assistant
+role: Python Course Assistant (volunteer)
 location: Lima, Peru
 start: 2024-07-01
 end: 2024-08-31

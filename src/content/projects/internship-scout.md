@@ -8,6 +8,7 @@ status: active
 repoNote: Public repo — github.com/rfbert/internship-scout
 summary:
   problem: "Internship search is high-volume and low-signal — hundreds of postings a day, few of them relevant."
+  builtLabel: "Specified"
   built: "A five-stage pipeline I specified: collect → dedupe → eligibility rules → LLM scoring that cites verbatim posting text → kanban."
   result: "Two deployments, a public demo and a private instance against the live search. Idempotent runs, with Vitest unit and integration tests gating CI; a Playwright end-to-end spec runs locally."
 featured: true

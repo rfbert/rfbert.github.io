@@ -8,6 +8,8 @@ const summary = z
   .object({
     problem: z.string(),
     built: z.string(),
+    // Optional override for the spec strip's 'Built' label.
+    builtLabel: z.string().optional(),
     result: z.string(),
   })
   .optional();

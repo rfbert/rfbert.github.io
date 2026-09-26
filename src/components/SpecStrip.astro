@@ -8,14 +8,16 @@
 interface Props {
   problem: string;
   built: string;
+  /** Label for the Built row; defaults to 'Built'. */
+  builtLabel?: string;
   result: string;
   stack?: string[];
   class?: string;
 }
-const { problem, built, result, stack = [], class: className } = Astro.props;
+const { problem, built, builtLabel = 'Built', result, stack = [], class: className } = Astro.props;
 const rows = [
   { label: 'Problem', value: problem },
-  { label: 'Built', value: built },
+  { label: builtLabel, value: built },
   { label: 'Result', value: result },
 ] as const;
 ---

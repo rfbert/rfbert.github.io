@@ -11,7 +11,7 @@ export const site = {
   education: {
     line: 'B.S. Computer Science, Oregon State University — completes June 2028. GPA 4.0, Honors Scholar Track B. Area of Specialization: Artificial Intelligence and Scalable Computing, an approved 34-credit custom area; its graduate-level courses are scheduled for 2027–28 through OSU’s Accelerated Master’s Program.',
     coursework:
-      'Specialization — Artificial Intelligence and Scalable Computing: Vector Calculus I (completed 2025); courses scheduled 2026–28: Machine Learning, Deep Learning, Computer Vision I, Big Ideas in AI, Algorithms (Design, Analysis and Implementation), Parallel Programming, Cloud Application Development, Intro to Artificial Intelligence · Also: Computer Architecture & Assembly Language, Data Structures, Algorithms, Calculus I–III, Linear Algebra, Discrete Mathematics, Statistics · Fall 2026: Intro to AI, Intro to Databases, Software Engineering I, Web Development.',
+      'Specialization — Artificial Intelligence and Scalable Computing: Vector Calculus I (completed 2025), Intro to Artificial Intelligence (in progress, Fall 2026); scheduled through 2028: Machine Learning, Deep Learning, Computer Vision I, Big Ideas in AI, Algorithms (Design, Analysis and Implementation), Parallel Programming, Cloud Application Development · Also: Computer Architecture & Assembly Language, Data Structures, Algorithms, Calculus I–II, Linear Algebra, Discrete Mathematics, Statistics · Fall 2026: Intro to Databases, Software Engineering I, Web Development.',
   },
   contacts: [
     { label: 'Email', value: 'rf.bertolotti@gmail.com', href: 'mailto:rf.bertolotti@gmail.com' },
@@ -30,6 +30,7 @@ export const site = {
     { title: 'Responsible Conduct of Research (All Disciplines)', detail: 'CITI Program (2025–2029)' },
     { title: 'Conflicts of Interest in Research Training', detail: 'CITI Program (2026–2029)' },
     { title: 'Specialized Certificate in Data Science and Artificial Intelligence', detail: 'Universidad de San Martín de Porres (Aug 2025)' },
+    { title: 'Specialization Program in Data Science and AI Projects', detail: 'Universidad de San Martín de Porres (Jun 2025)' },
     { title: 'Google: Artificial Intelligence & Productivity', detail: 'Santander Open Academy (2026)' },
     { title: 'Volunteer Organizer, community donation & food drives', detail: '65+ children and families, Peru (2023)' },
   ],

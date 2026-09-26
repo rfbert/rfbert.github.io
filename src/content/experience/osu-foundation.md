@@ -11,4 +11,4 @@ summary:
 order: 3
 ---
 
-- Built data visualizations and summary reports from operational datasets for institutional reporting; maintained production web pages in Sitefinity CMS
+- Build data visualizations and summary reports from operational datasets for institutional reporting; maintain production web pages in Sitefinity CMS

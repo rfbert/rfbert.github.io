@@ -7,7 +7,7 @@ statusLabel: Manuscript under review
 summary:
   problem: "Bit flips in GPU memory can silently corrupt LLM inference, and a model at another scale is a cheap reference for noticing when they have."
   built: "Robustness experiments and benchmarks supporting a speculative-decoding defense, where draft and target models cross-check each other."
-  result: "Accuracy under critical faults restored from 0% to 96.9–99.4%, at 0.1–0.4% latency overhead. Manuscript under review."
+  result: "The manuscript reports accuracy under critical faults restored from 0% to 96.9–99.4%, at 0.1–0.4% latency overhead; under review."
 order: 1
 ---
 

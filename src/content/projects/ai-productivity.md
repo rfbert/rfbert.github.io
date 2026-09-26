@@ -9,10 +9,10 @@ status: shipped
 summary:
   problem: "Recurring scheduling and communication tasks ate time and invited manual errors."
   built: "One automation layer connecting Google Calendar, Gmail, Telegram, Notion, and Google Sheets."
-  result: "12+ recurring tasks automated; built as the capstone of my Diploma in Artificial Intelligence at USMP (final grade 98%)."
+  result: "12+ recurring tasks automated; built as part of my Diploma in Artificial Intelligence at USMP (final grade 98%)."
 order: 2
 ---
 
 An automation workflow connecting Google Calendar, Gmail, Telegram, Notion, and Google Sheets. It automated 12+ recurring scheduling and communication tasks I had been doing by hand. It was also the start of a habit I still keep: using AI tooling for personal productivity and for development.
 
-Built as the capstone work of my Diploma in Artificial Intelligence at USMP (final grade 98%).
+Built as part of my Diploma in Artificial Intelligence at USMP (final grade 98%).

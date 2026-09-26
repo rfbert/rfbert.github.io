@@ -38,7 +38,7 @@ Site: https://rfbert.me
 ## Content maintenance
 
 - New project/research/experience → add a `.md` under `src/content/…` (schema-typed).
-- Updated resume → `cp ~/Documents/Applications-Summer2027/_MASTER/resume-master-general.pdf public/resume.pdf`.
+- Updated resume → run `~/Documents/Applications-Summer2027/_MASTER/build-site-resume.sh` (builds the WEBSITE copy from the same .tex **without the phone number** and copies it to `public/resume.pdf`; never copy the company PDF here — it carries the phone).
 - **2026-09-26** — internship ended 2026-09-15; the closing-deliverable bullet is in
   `src/content/experience/mibanco.md`; no further Mibanco metrics will exist (never invent one).
   (Supersedes the earlier "TODO after Summer 2026" item asking for a quantified-results bullet.)

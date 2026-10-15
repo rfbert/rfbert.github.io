@@ -9,7 +9,7 @@ stack: [Databricks, Python, SQL, Azure AI Speech]
 summary:
   problem: "Recorded customer audio had to become structured, usable data for production workflows."
   built: "A parallelized audio-ingestion and speech-to-text pipeline on Databricks with Azure AI Speech, plus a prototype LLM interpretation layer over the transcripts."
-  result: "Cut end-to-end runtime from 7 min per request — 20 min under load — to a stable 5 min; partially adopted on real customer calls at Peru’s largest microfinance bank, rollout paused for other priorities."
+  result: "Cut end-to-end runtime from 7 min per request (20 min under load) to a stable 5 min. Transcription was partially adopted on real customer calls at Peru’s largest microfinance bank; rollout paused for other priorities."
 order: 1
 ---
 

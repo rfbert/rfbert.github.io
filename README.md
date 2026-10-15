@@ -21,8 +21,7 @@ npm run check      # astro check (types)
 - `src/components/EccWord.astro` — the operable signature strip (one ECC word, single/double
   fault controls); the per-view SEU flip and parity rail live in `src/components/SiteShell.astro`
 - `src/lib/og.ts` + `src/pages/og/[slug].png.ts` — build-time OG images (`design/og-philosophy.md`)
-- `public/resume.pdf` — copied from `~/Documents/Applications-Summer2027/_MASTER/resume-master-general.pdf`;
-  re-copy after resume updates
+- `public/resume.pdf` — the website copy (no phone number), built by `~/Documents/Applications-Summer2027/_MASTER/build-site-resume.sh`; never copy `resume-master-general.pdf` here
 - `PRODUCT.md` / `DESIGN.md` — design-system context (impeccable)
 
 ## Deploy (first time)

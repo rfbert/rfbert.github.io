@@ -11,4 +11,4 @@ summary:
 order: 3
 ---
 
-- Build data visualizations and summary reports from operational datasets for institutional reporting; maintain production web pages in Sitefinity CMS
+- Build data visualizations and summary reports from operational datasets for institutional reporting, and analyze engagement metrics with Matomo and Fundmetric for the Foundation's digital properties; maintain production web pages in Sitefinity CMS

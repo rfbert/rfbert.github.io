@@ -23,10 +23,9 @@ const fmt = (d: Date) =>
 // Internship Scout's verifiable engineering facts — all defensible from the
 // project write-up, surfaced as artifact evidence beside the architecture.
 const scoutEvidence = [
-  'Idempotent pipeline runs',
   'Vitest unit + integration tests gate CI',
   'Deterministic rules run before any model call',
-  'LLM scores must cite verbatim posting text',
+  'Weighted rubric scoring with LLM-assessed inputs',
   'A person accepts every result before it counts',
 ];
 ---
@@ -82,13 +81,13 @@ const scoutEvidence = [
               <div class="mt-5">
                 {/* Architecture, not decoration: the real data flow — multi-source
                     collection, the dedupe/rules/LLM pipeline, Postgres, and the ranked
-                    kanban board — drawn in the site's schematic grammar. */}
+                    application tracker — drawn in the site's schematic grammar. */}
                 <figure class="schematic max-w-lg text-muted">
                   <svg viewBox="0 0 360 116" class="w-full" role="img" aria-labelledby="scout-arch-title">
                     <title id="scout-arch-title">
                       Architecture: the pipeline collects postings from multiple sources, runs them
-                      through dedupe, an eligibility rules engine, and LLM scoring that cites verbatim
-                      posting text, writes to Postgres, and surfaces ranked results on a kanban board.
+                      through dedupe, an eligibility rules engine, and weighted rubric scoring with
+                      LLM-assessed inputs, writes to Postgres, and surfaces ranked results in an application tracker.
                     </title>
                     <g font-family="IBM Plex Mono, monospace" font-size="10.5" fill="currentColor">
                       <text x="180" y="18" text-anchor="middle">deterministic gates before any model call</text>
@@ -119,7 +118,7 @@ const scoutEvidence = [
                       <text x="139" y="64" text-anchor="middle">pipeline</text>
                       <text x="139" y="78" text-anchor="middle" font-size="9">rules · LLM score</text>
                       <text x="228" y="100" text-anchor="middle">Postgres</text>
-                      <text x="320" y="100" text-anchor="middle">kanban</text>
+                      <text x="320" y="100" text-anchor="middle">tracker</text>
                     </g>
                   </svg>
                 </figure>

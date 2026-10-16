@@ -20,7 +20,7 @@ export const site = {
     { label: 'Resume', value: 'resume.pdf', href: '/resume.pdf' },
   ],
   awards: [
-    { title: 'URSA Engage Undergraduate Research Award', detail: "OSU’s competitive, stipend-funded undergraduate research program — TRUE AI Lab (2025)" },
+    { title: 'URSA Engage Undergraduate Research Award', detail: "OSU’s competitive, stipend-funded undergraduate research program — TRUE AI Lab (Winter–Spring 2026)" },
     { title: 'Vice President, Alpha Lambda Delta National Honor Society', detail: 'OSU chapter (since September 2025)' },
     { title: 'Treasurer, Cuban Salsa – Rueda de Casino Social Club', detail: 'Oregon State University (since October 2026)' },
     { title: 'LEAP — Leadership, Empowerment & Purpose Program', detail: 'OSU College of Engineering, completed 2025–26; helped two professors in Peru bring technology and AI tools into their university classrooms' },
@@ -34,7 +34,7 @@ export const site = {
     { title: 'Specialized Certificate in Data Science and Artificial Intelligence', detail: 'Universidad de San Martín de Porres (Aug 2025)' },
     { title: 'Specialization Program in Data Science and AI Projects', detail: 'Universidad de San Martín de Porres (Jun 2025)' },
     { title: 'Google: Artificial Intelligence & Productivity', detail: 'Santander Open Academy (2026)' },
-    { title: 'Volunteer Organizer, community donation & food drives', detail: '65+ children and families, Peru (2023)' },
+    { title: 'Volunteer Organizer, community donation & food drives', detail: 'Peru (2023)' },
   ],
   nav: [
     { label: 'Experience', href: '/experience/' },

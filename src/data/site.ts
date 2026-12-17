@@ -11,7 +11,7 @@ export const site = {
   education: {
     line: 'B.S. Computer Science, Oregon State University — completes June 2028. GPA 4.0, Honors Scholar Track B. Area of Specialization: Artificial Intelligence and Scalable Computing, an approved 34-credit custom area; its graduate-level courses are scheduled for 2027–28 through OSU’s Accelerated Master’s Program.',
     coursework:
-      'Specialization — Artificial Intelligence and Scalable Computing: Vector Calculus I (completed 2025), Intro to Artificial Intelligence (in progress, Fall 2026); scheduled through 2028: Machine Learning, Deep Learning, Computer Vision I, Big Ideas in AI, Algorithms (Design, Analysis and Implementation), Parallel Programming, Cloud Application Development · Also: Computer Architecture & Assembly Language, Data Structures, Analysis of Algorithms, Calculus I–II, Linear Algebra, Discrete Mathematics, Statistics · Fall 2026: Intro to Databases, Software Engineering I, Web Development.',
+      'Specialization — Artificial Intelligence and Scalable Computing: Vector Calculus I and Intro to Artificial Intelligence (completed); scheduled through 2028: Machine Learning, Deep Learning, Computer Vision I, Big Ideas in AI, Algorithms (Design, Analysis and Implementation), Parallel Programming, Cloud Application Development · Also completed: Intro to Databases, Software Engineering I, Web Development, Computer Architecture & Assembly Language, Data Structures, Analysis of Algorithms, Calculus I–II, Linear Algebra, Discrete Mathematics, Statistics.',
   },
   contacts: [
     { label: 'Email', value: 'rf.bertolotti@gmail.com', href: 'mailto:rf.bertolotti@gmail.com' },

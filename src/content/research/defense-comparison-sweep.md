@@ -11,7 +11,7 @@ summary:
 order: 2
 ---
 
-Published defenses against bit-flip attacks are each evaluated on their own benchmark, under their own fault model, so there is no honest answer to *which one should I use*. The team set the evaluation priorities; I ran the comparison: **7 defense configurations × 2 attack classes (damage and stealth) × 3 benchmarks (GSM8K, DROP, TriviaQA)**, swept across flip counts from 0 to 50 — 42 evaluation cells, on Llama-3-8B.
+Published defenses against bit-flip attacks are each evaluated on their own benchmark, under their own fault model, so there is no honest answer to the question *which one should I use?* The team set the evaluation priorities; I ran the comparison: **7 defense configurations × 2 attack classes (damage and stealth) × 3 benchmarks (GSM8K, DROP, TriviaQA)**, swept across flip counts from 0 to 50 — 42 evaluation cells, on Llama-3-8B.
 
 **What CSMR's results show.** Separately from the sweep, I analyzed the existing Llama-3-8B results of CSMR, the manuscript's draft-model defense, under the same damage and stealth attacks. Every fault CSMR detected was also corrected. That means the repair step is not where the losses are — every answer that comes back wrong is a *detection* failure. The losses are in the early-warning signal, not in recovery.
 

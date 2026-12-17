@@ -26,7 +26,7 @@ export const site = {
     { title: 'LEAP — Leadership, Empowerment & Purpose Program', detail: 'OSU College of Engineering, completed 2025–26; helped two professors in Peru bring technology and AI tools into their university classrooms' },
     { title: 'Academic Excellence Award, Universidad de San Martín de Porres', detail: 'Top student for grades and class contribution' },
     { title: "Dean’s List, College of Engineering", detail: 'Spring 2026 — GPA 3.75+ with 12+ credits' },
-    { title: 'Honor Roll, Oregon State University', detail: 'Every term enrolled, Fall 2024 – Spring 2026 (7 terms)' },
+    { title: 'Honor Roll, Oregon State University', detail: 'Every term enrolled, Fall 2024 – Fall 2026 (8 terms)' },
     { title: 'Diploma in Artificial Intelligence, USMP', detail: 'Final grade 98%; 100% in Fundamentals, Generative AI, and Applications (2025)' },
     { title: 'AI Fluency for Nonprofits', detail: 'Anthropic (May 2026)' },
     { title: 'Responsible Conduct of Research (All Disciplines)', detail: 'CITI Program (2025–2029)' },

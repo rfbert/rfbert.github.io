@@ -20,7 +20,7 @@ export const site = {
     { label: 'Resume', value: 'resume.pdf', href: '/resume.pdf' },
   ],
   awards: [
-    { title: 'URSA Engage Undergraduate Research Award', detail: "OSU’s competitive, stipend-funded undergraduate research program — TRUE AI Lab (Winter–Spring 2026)" },
+    { title: 'URSA Engage Undergraduate Research Program', detail: "Selected for OSU’s funded undergraduate research program — TRUE AI Lab (Winter–Spring 2026)" },
     { title: 'Vice President, Alpha Lambda Delta National Honor Society', detail: 'OSU chapter (since September 2025)' },
     { title: 'Treasurer, Cuban Salsa – Rueda de Casino Social Club', detail: 'Oregon State University (since October 2026)' },
     { title: 'LEAP — Leadership, Empowerment & Purpose Program', detail: 'OSU College of Engineering, completed 2025–26; helped two professors in Peru bring technology and AI tools into their university classrooms' },

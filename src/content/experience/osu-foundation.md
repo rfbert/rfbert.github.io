@@ -12,6 +12,6 @@ order: 3
 ---
 
 - Built the CH2M HILL Alumni Center page in Sitefinity CMS, and maintain other site pages
-- Write internal reports and build Matomo dashboards
+- Produce internal reports and Matomo dashboards
 - Audit cookie compliance on five websites in CookieYes
-- Wrote one SQL analysis of Experience Portal logins
+- Analyzed Experience Portal login data in SQL

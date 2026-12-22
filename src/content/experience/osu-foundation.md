@@ -3,14 +3,15 @@ organization: Oregon State University Foundation
 role: Digital Technology Student Assistant
 location: Corvallis, OR
 start: 2026-01-05
-stack: [SQL, Matomo, CookieYes, Sitefinity CMS]
+stack: [Sitefinity CMS, CookieYes, Matomo, SQL]
 summary:
-  problem: "Website and portal activity needed to become usable reports, and the Foundation's sites needed privacy compliance and upkeep."
-  built: "SQL reports on portal logins, Matomo dashboards, cookie-compliance audits, and the CH2M HILL Alumni Center page in Sitefinity CMS."
-  result: "Reports for internal use, and cookie compliance audited on five websites."
+  problem: "The Foundation's sites needed upkeep and privacy compliance, and website activity needed to become usable reports."
+  built: "The CH2M HILL Alumni Center page in Sitefinity CMS, internal reports, cookie-compliance audits, and Matomo dashboards."
+  result: "Cookie compliance audited on five websites, and reports for internal use."
 order: 3
 ---
 
-- Write multi-table SQL queries on Experience Portal logins and build Matomo dashboards for internal reporting
-- Audit cookie compliance on five websites in CookieYes
 - Built the CH2M HILL Alumni Center page in Sitefinity CMS, and maintain other site pages
+- Write internal reports and build Matomo dashboards
+- Audit cookie compliance on five websites in CookieYes
+- Wrote one SQL analysis of Experience Portal logins

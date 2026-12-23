@@ -27,7 +27,7 @@ export const site = {
     { title: 'Academic Excellence Award, Universidad de San Martín de Porres', detail: 'Top student for grades and class contribution' },
     { title: "Dean’s List, College of Engineering", detail: 'Spring 2026 — GPA 3.75+ with 12+ credits' },
     { title: 'Honor Roll, Oregon State University', detail: 'Every term enrolled, Fall 2024 – Fall 2026 (8 terms)' },
-    { title: 'Diploma in Artificial Intelligence, USMP', detail: 'Final grade 98%; 100% in Fundamentals, Generative AI, and Applications (2025)' },
+    { title: 'Diploma in Artificial Intelligence, USMP', detail: 'Courses in Fundamentals of AI, Generative AI, and AI Applications for Projects (2025)' },
     { title: 'AI Fluency for Nonprofits', detail: 'Anthropic (May 2026)' },
     { title: 'Responsible Conduct of Research (All Disciplines)', detail: 'CITI Program (2025–2029)' },
     { title: 'Conflicts of Interest in Research Training', detail: 'CITI Program (2026–2029)' },
